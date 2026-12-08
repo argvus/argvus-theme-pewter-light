@@ -2,11 +2,11 @@
   "schema_version": 1,
   "layout": {
     "taskbar": {
-      "margin_bottom": 0,
+      "margin_bottom": 2,
       "margin_left": 0,
       "margin_right": 0,
-      "margin_top": 2,
-      "position": "bottom"
+      "margin_top": 0,
+      "position": "top"
     },
     "window": {
       "border_size": 2,

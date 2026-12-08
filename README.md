@@ -18,7 +18,7 @@ The theme directory is `src/usr/share/argvus/themes/pewter-light/`:
 - `overrides/`: component files for notifications, removable devices, taskbar
   calendar, terminal, TUI, window controls and window mode.
 - `appearance.json`: applied when the theme is switched on. It sets square
-  corners, a 2px window border and the taskbar at the bottom, and turns off
+  corners, a 2px window border and the taskbar at the top, and turns off
   blur, transparency and animations. It resets the user's layout and effects
   settings.
 
