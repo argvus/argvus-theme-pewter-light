@@ -1,0 +1,155 @@
+# ARGVUS theme manifest (schema 2).
+#
+# Pewter Light: the classic Windows 95 grey look, inspired by the Raleigh GTK
+# theme (https://github.com/thesquash/gtk-theme-raleigh). Only colour values are
+# used; no asset of that theme is part of this package.
+#
+# Check it at any time with `make check`, and try it on your desktop with
+# `make try`.
+schema = 2
+
+id = "pewter-light"
+name = "Pewter Light"
+category = "light"
+wallpaper = "/usr/share/backgrounds/argvus/abstract/light/pewter-light-abstract-light.jxl"
+wallpapers = []
+
+[name_i18n]
+en-US = "Pewter Light"
+pt-BR = "Pewter Light"
+
+[palette]
+bg = "#C0C0C0"
+fg = "#000000"
+accent = "#000080"
+
+# The four shades of a 3D bevel, the white of input fields and the tooltip.
+bevel_light = "#FFFFFF"
+bevel_midlight = "#DFDFDF"
+bevel_shadow = "#808080"
+bevel_dark = "#000000"
+field_bg = "#FFFFFF"
+tooltip_bg = "#FFFFE1"
+
+# Semantic colours, dark enough to read on the grey face.
+danger = "#800000"
+ok = "#005000"
+warn = "#503C00"
+
+fg_dim = "#202020"
+fg_subtle = "#404040"
+fg_faint = "#606060"
+
+# Opaque grey surfaces.
+bg_panel = "@bg"
+bg_card = "@bg"
+bg_card_alt = "@bg"
+bg_header = "@bg"
+bg_item = "@bg"
+bg_item_hover = "@bevel_midlight"
+border_subtle = "@bevel_shadow"
+scrollbar_bg = "@bevel_midlight"
+scrollbar_fg = "@bevel_shadow"
+
+# Window frames: navy when focused, grey when not.
+hypr_border_active = "@accent"
+hypr_border_inactive = "@bevel_shadow"
+hypr_groupbar_inactive = "@bevel_shadow"
+
+# Title bar: navy with white text and dark buttons.
+window_controls_close = "#800000"
+
+bar_background = "@bg"
+bar_background_rgba = "@bg"
+bar_foreground2 = "@fg"
+bar_hover = "@bevel_midlight"
+bar_mpris_bg = "@bg"
+bar_mpris_fg_anim = "@fg"
+bar_ok = "@ok"
+bar_warn = "@warn"
+bar_recording_pause = "@warn"
+bar_right1_bg = "@bg"
+bar_right02_bg = "@bg"
+
+notify_app_background = "@bg"
+notify_low_background = "@bg"
+notify_low_foreground = "@fg"
+notify_normal_background = "@bg"
+notify_normal_foreground = "@fg"
+notify_critical_background = "@danger"
+notify_critical_foreground = "#FFFFFF"
+
+tui_bg = "@bg"
+tui_bg_alpha = "@bg"
+tui_surface = "@bevel_midlight"
+tui_surface_alt = "@bevel_midlight"
+tui_muted = "@fg_subtle"
+tui_dim = "@fg_faint"
+tui_border = "@bevel_shadow"
+tui_focus = "@bevel_dark"
+tui_background = "@bevel_midlight"
+tui_accent_alpha = "@bevel_shadow"
+
+calendar_surface = "@bevel_midlight"
+calendar_muted = "@fg_subtle"
+calendar_dim = "@fg_faint"
+calendar_border = "@bevel_shadow"
+calendar_focus = "@bevel_dark"
+calendar_background = "@bevel_midlight"
+calendar_accent_alpha = "@bevel_shadow"
+
+lock_color = "@bg"
+lock_color_2 = "@fg"
+lock_color_3 = "@fg_subtle"
+lock_inner_color = "@field_bg"
+
+telemetry_window_bg = "@bg"
+telemetry_window_bg_rgba = "@bg"
+telemetry_disconnected = "@fg_faint"
+
+storage_background_color = "@bg"
+storage_background_color_2 = "@accent"
+
+time_surface = "@bevel_midlight"
+time_surface_strong = "@bevel_midlight"
+time_muted = "@fg_subtle"
+time_border = "@bevel_shadow"
+time_focus = "@bevel_dark"
+time_break = "#005000"
+time_long_break = "#800080"
+time_danger = "@danger"
+
+toolkit_background = "@bg"
+toolkit_base = "@field_bg"
+toolkit_alternate_base = "@bevel_midlight"
+
+term_selection_background = "@accent"
+term_selection_foreground = "#FFFFFF"
+
+# The 16 VGA colours; the light ones are darkened to read on the white terminal.
+[ansi]
+color0 = "#000000"
+color1 = "#800000"
+color2 = "#006400"
+color3 = "#6B5900"
+color4 = "#000080"
+color5 = "#800080"
+color6 = "#006666"
+color7 = "#606060"
+color8 = "#505050"
+color9 = "#B00000"
+color10 = "#007800"
+color11 = "#7A6400"
+color12 = "#0000CC"
+color13 = "#A000A0"
+color14 = "#007373"
+color15 = "#404040"
+
+[overrides]
+notifications = "overrides/notifications.dunstrc"
+removable-devices = "overrides/removable-devices.css"
+taskbar-calendar = "overrides/taskbar-calendar.css"
+terminal = "overrides/terminal.conf"
+tui = "overrides/tui.css"
+window-controls = "overrides/window-controls.lua"
+window-mode = "overrides/window-mode.css"

@@ -1,0 +1,35 @@
+#storage-menu-overlay,
+#storage-click-catcher {
+  background-color: transparent;
+}
+
+.storage-popup-menu {
+  background-color: {{ @storage_background_color | hex }};
+  border-radius: 0;
+  border-style: solid;
+  border-width: 2px;
+  border-color: {{ @bevel_light | hex }} {{ @bevel_dark | hex }} {{ @bevel_dark | hex }} {{ @bevel_light | hex }};
+  box-shadow: inset 1px 1px {{ @bevel_midlight | hex }}, inset -1px -1px {{ @bevel_shadow | hex }};
+  padding: 3px;
+}
+
+.storage-menu-row {
+  color: {{ @fg | hex }};
+  background-color: transparent;
+  background-image: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  text-decoration: none;
+}
+
+.storage-menu-row:hover,
+.storage-menu-row.submenu-open,
+.storage-menu-row.pointer-over {
+  color: {{ @storage_background_color_2 | contrast | hex }};
+  background-color: {{ @storage_background_color_2 | hex }};
+  background-image: none;
+  border: 0;
+  box-shadow: none;
+  text-decoration: none;
+}

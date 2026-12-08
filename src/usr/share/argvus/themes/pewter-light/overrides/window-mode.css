@@ -1,0 +1,24 @@
+.argvus-window-mode {
+  background-color: {{ @bg | hex }};
+  color: {{ @fg | hex }};
+  border-radius: 0;
+  border-style: solid;
+  border-width: 2px;
+  border-color: {{ @bevel_light | hex }} {{ @bevel_dark | hex }} {{ @bevel_dark | hex }} {{ @bevel_light | hex }};
+  box-shadow: inset 1px 1px {{ @bevel_midlight | hex }}, inset -1px -1px {{ @bevel_shadow | hex }};
+}
+.argvus-window-mode button {
+  background: {{ @bg | hex }};
+  border-radius: 0;
+  border-style: solid;
+  border-width: 2px;
+  border-color: {{ @bevel_light | hex }} {{ @bevel_dark | hex }} {{ @bevel_dark | hex }} {{ @bevel_light | hex }};
+}
+.argvus-window-mode button:active,
+.argvus-window-mode button:checked {
+  border-color: {{ @bevel_dark | hex }} {{ @bevel_light | hex }} {{ @bevel_light | hex }} {{ @bevel_dark | hex }};
+}
+.argvus-window-mode button:focus-visible {
+  outline: 1px dotted {{ @bevel_dark | hex }};
+  outline-offset: -4px;
+}

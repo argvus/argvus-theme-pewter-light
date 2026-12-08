@@ -1,0 +1,95 @@
+@define-color argvus_bg {{ @tui_bg | hex }};
+@define-color argvus_bg_alpha {{ @calendar_bg_alpha | rgba }};
+@define-color argvus_bg_effective @argvus_bg_alpha;
+@define-color argvus_surface {{ @calendar_surface | hex }};
+@define-color argvus_fg {{ @calendar_fg | hex }};
+@define-color argvus_muted {{ @calendar_muted | hex }};
+@define-color argvus_dim {{ @calendar_dim | rgba }};
+@define-color argvus_accent {{ @calendar_accent | hex }};
+@define-color argvus_accent_alpha {{ @calendar_accent_alpha | rgba }};
+@define-color argvus_border {{ @calendar_border | rgba }};
+@define-color argvus_focus {{ @calendar_focus | rgba }};
+
+.argvus-calendar {
+  background: @argvus_bg_effective;
+  color: @argvus_fg;
+  border-radius: 0;
+  border-style: solid;
+  border-width: 2px;
+  border-color: {{ @bevel_light | hex }} {{ @bevel_dark | hex }} {{ @bevel_dark | hex }} {{ @bevel_light | hex }};
+  box-shadow: inset 1px 1px {{ @bevel_midlight | hex }}, inset -1px -1px {{ @bevel_shadow | hex }};
+}
+
+.calendar-title,
+.agenda-title,
+.event-title,
+.editor-title,
+.day-has-event {
+  color: @argvus_fg;
+}
+
+.nav-button,
+.event-time,
+.editor-check,
+.editor-value,
+.editor-action,
+.events-toggle {
+  color: @argvus_muted;
+}
+
+.today-button,
+.add-event,
+.weekday,
+.day-current,
+.editor-label,
+.editor-save,
+.events-toggle:checked {
+  color: @argvus_accent;
+}
+
+.editor-delete {
+  color: {{ @calendar_color | hex }};
+}
+
+.nav-button:hover,
+.add-event:hover,
+.day:hover,
+.event-button:hover,
+.editor-action:hover,
+.agenda row:hover,
+.event-row:hover {
+  background: @argvus_surface;
+  border-color: {{ @bevel_light | hex }} {{ @bevel_shadow | hex }} {{ @bevel_shadow | hex }} {{ @bevel_light | hex }};
+}
+
+.editor-entry,
+.event-editor entry {
+  background: {{ @field_bg | hex }};
+  border-radius: 0;
+  border-color: {{ @bevel_shadow | hex }} {{ @bevel_light | hex }} {{ @bevel_light | hex }} {{ @bevel_shadow | hex }};
+}
+
+.nav-button:focus,
+.add-event:focus,
+.day:focus,
+.event-button:focus,
+.editor-action:focus,
+.editor-entry:focus,
+.event-editor entry:focus {
+  border-color: @argvus_focus;
+}
+
+.day-selected,
+.day-current.day-selected {
+  background: {{ @accent | hex }};
+  color: {{ @accent | contrast | hex }};
+}
+
+.day-outside-month,
+.agenda-empty {
+  color: @argvus_dim;
+}
+
+.event-divider {
+  color: @argvus_accent_alpha;
+}
